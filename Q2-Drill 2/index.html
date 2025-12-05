@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav-Bar</title>
+
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+        <img src="c:\Users\dell\Downloads\OBMC LOGO 2024-Circle.png" alt="logo" height="50px" width="50"> O.B Montessori Center
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="#home-section">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#about-section">About Us</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#enroll-section">Enroll</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="contact-section">Contact Us</a>
+            </li>
+        </ul>
+       <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-primary" type="button">Search</button>
+       </form>
+    </div>
+    </div>
+    </nav>
+    <div class="container-fluid mt-3">
+        <div class="containter p-5 mt-3 bg-light text-dark">
+            <h3>Home Page</h3><hr>
+            <p>
+               At O.B. Montessori Center, we are deeply committed to providing a warm, nurturing, and intellectually stimulating environment 
+               where students can thrive. Our institution upholds a strong tradition of academic excellence, fostering not only a love for learning 
+               but also the creativity, independence, and critical thinking skills essential for lifelong success.
+        </div>
+    </div>
+
+        <div class="containter p-5 mt-3 bg-light text-dark">
+            <h3>About Us</h3><hr>
+            <p>
+                Our Mission & Vision
+                Our Mission: To empower every student to achieve their personal best by fostering critical thinking, compassion, and a lifelong love of learning.
+                Our Vision: To be a leading educational institution recognized for innovative teaching, a supportive community, and students who make a positive impact on the world.
+
+        </div>
+    </div>
+
+   <div class="containter p-5 mt-3 bg-light text-dark">
+            <h3>Enroll</h3><hr>
+            <p>
+             Enroll Now and Start the Journey!
+             Join a community that nurtures independence, creativity, and lifelong learning. Secure your childs place today.
+        </div>
+    </div>
+
+                <!-- EMAIL -->
+                <div class="email mb-3">
+                    <label class="form-label" for="inputEmail">Email</label>
+                    <input type="email" class="form-control" id="inputEmail" placeholder="Email">
+                </div>
+
+                <!-- PASSWORD -->
+                <div class="password mb-3">
+                    <label class="form-label" for="inputPassword">Password</label>
+                    <input type="password" class="form-control" id="inputPassword" placeholder="Password">
+                </div>
+
+                <!-- CHECKBOX -->
+                <div class="remember mb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="checkRemember">
+                        <label class="form-check-label" for="checkRemember">Remember me</label>
+                    </div>
+                </div>
+
+                <!-- BUTTON -->
+                <button type="submit" class="btn btn-danger">Sign in</button>
+             <footer class="text-center py-3 bg-dark text-light mt-auto fixed bottom">
+             &copy;2025 Copyright
+    </footer>
+</form>
+</body>
+</html>
